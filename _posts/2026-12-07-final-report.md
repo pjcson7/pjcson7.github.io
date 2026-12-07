@@ -9,12 +9,12 @@ media_subpath: /assets/img/posts/final/
 
 
 **Members**
-- 박재형, 기계공학부
-- 정재훈, 컴퓨터소프트웨어공학부
-- 최승원, 경영학부
-- 하민우, 전기공학부
+- 박재형, 기계공학부 ,pjcson7@naver.com
+- 정재훈, 컴퓨터소프트웨어공학부, hy2023jjh@hanyang.ac.kr
+- 최승원, 경영학부, chseungwon@hanyang.ac.kr
+- 하민우, 전기공학부, haminwoo9@hanyang.ac.kr
 
-**Video:** (유튜브 링크)
+**Video:** https://www.youtube.com/watch?v=fewGd_bGiqg
 
 ## 목차
 - **Ⅰ. 프로젝트 소개**
